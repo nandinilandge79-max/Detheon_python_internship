@@ -1,0 +1,16 @@
+# Core agent framework (LangChain 1.x uses langchain.agents.create_agent)
+langchain>=1.0,<2.0
+langchain-core>=1.0,<2.0
+
+# Gemini integration (reads GOOGLE_API_KEY)
+langchain-google-genai>=3.0
+
+# Web search (the maintained successor of the old "duckduckgo_search" package)
+ddgs>=9.0
+
+# Configuration / validation
+python-dotenv>=1.0
+pydantic>=2.0
+
+# Testing (optional)
+pytest>=8.0

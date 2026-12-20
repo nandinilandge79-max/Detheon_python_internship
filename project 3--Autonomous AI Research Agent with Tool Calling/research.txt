@@ -1,0 +1,28 @@
+PERSONAL RESEARCH NOTES: GENERATIVE AI (SAMPLE DATA FOR TESTING)
+================================================================
+Note: the figures below are illustrative sample values written for this
+project. Replace them with your own research.
+
+1. Key themes
+- Large Language Models (LLMs) are moving from chatbots to autonomous agents
+  that can call tools, search the web and read documents.
+- Retrieval-Augmented Generation (RAG) is the most common way to ground
+  model answers in private or up-to-date data.
+- Smaller, cheaper models are becoming good enough for many everyday tasks.
+- Evaluation, safety and cost control are the main challenges in production.
+
+2. Sample adoption statistics (illustrative)
+- Companies experimenting with Generative AI in 2025: 52 percent
+- Companies experimenting with Generative AI in 2026: 68 percent
+- Average number of AI tools used per team in 2025: 4
+- Average number of AI tools used per team in 2026: 7
+
+3. Frameworks I am learning
+- LangChain: building blocks for LLM apps (models, tools, agents).
+- LangGraph: graph-based runtime that powers LangChain agents.
+- Vector databases: FAISS and Chroma for similarity search.
+
+4. Open questions
+- How reliable is tool selection when several tools could answer a query?
+- How should an agent recover when a tool returns an error?
+- What is the best way to log agent actions without exposing private reasoning?
