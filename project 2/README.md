@@ -128,6 +128,7 @@ Create the empty repository on github.com first. If you ever commit a key by mis
 
 ## Author
 Nandini Gopal Landge 
-- B.Tech CSE (AI & ML) -
+- B.Tech CSE (AI & ML)
 -nandinilandge79@gmail.com
-
+GitHub: https://github.com/nandinilandge79-max
+LinkedIn: https://www.linkedin.com/in/nandini-landge-58
