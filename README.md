@@ -207,9 +207,9 @@ python3 main.py --type invoice --input sample_data/sample_invoice.txt --demo
 ### `output/resume_output.json` (Generated in DEMO mode)
 ```json
 {
-  "candidate_name": "Aarav Sharma",
-  "email": "aarav.sharma@example.com",
-  "phone": "+91-9876543210",
+  "candidate_name": "pranjali landge",
+  "email": "pranjalilandge@example.com",
+  "phone": "+91-9876543xxx",
   "education": [
     {
       "degree": "B.Tech in Computer Science and Engineering (AI & ML)",
